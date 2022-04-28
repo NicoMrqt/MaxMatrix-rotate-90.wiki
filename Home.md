@@ -10,3 +10,4 @@ Schéma pour 1 Module (exemple: bonjour.ino)
 
 Schéma pour 4 Module pour scrolling (exemple: bonjour_scrolling.ino) 
 
+![](https://github.com/NicoMrqt/MaxMatrix90/blob/856b0b102b9be24a177b86512168a4806859ca93/Docs/Montage%20Scrolling.PNG)
