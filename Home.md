@@ -12,3 +12,4 @@ Schéma pour 4 Module pour scrolling (exemples: caractere_scrolling.ino et messa
 
 ![](https://github.com/NicoMrqt/MaxMatrix90/blob/856b0b102b9be24a177b86512168a4806859ca93/Docs/Montage%20Scrolling.PNG)
 
+https://github.com/NicoMrqt/MaxMatrix90/blob/c671fe9895f7fcb12e5e72ecc4e57bb976b043d6/Docs/Caract%C3%A8res%20num%C3%A9riques%20et%20alphab%C3%A9tiques%20pour%20matrice%20Led..txt
